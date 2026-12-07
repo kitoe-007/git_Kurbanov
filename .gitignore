@@ -1,0 +1,5 @@
+# do not push files with type:
+# ignore all files with file extension log
+*.log
+# ignore all files with file extension dll
+*.dll
